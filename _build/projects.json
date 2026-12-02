@@ -181,13 +181,23 @@
  {
   "id": "splint",
   "title": "Mallet-Finger Splint",
-  "kind": "Design for a person · 2023 to 2024",
+  "kind": "Design for a person · 2023 to 2026",
   "img": "assets/gallery-img-2351.jpg",
   "alt": "A printed finger splint with ventilation holes",
   "url": "https://spfmakerclub.wordpress.com/mallet-finger-splint/",
   "short": "Custom splints for my dad, revised from his feedback.",
   "text": [
-   "After my dad hurt his finger, the splint he was given was uncomfortable to wear all day. I designed my own in CAD and printed revision after revision around what he told me: how it fit, whether he could type, how it felt by the evening. Each version on the journal shows what changed and why."
+   "After my dad hurt his finger, the splint he was given was uncomfortable to wear all day. I designed my own in CAD and printed revision after revision around what he told me: how it fit, whether he could type, how it felt by the evening. In 2026 I rebuilt it as OpenMallet, a free site where anyone can type in their own finger measurements and print a splint sized to them."
+  ],
+  "models": [
+   [
+    "https://anwarokhan.github.io/openmallet/",
+    "Make your own on OpenMallet"
+   ],
+   [
+    "https://github.com/anwarokhan/openmallet",
+    "Source on GitHub"
+   ]
   ]
  },
  {
